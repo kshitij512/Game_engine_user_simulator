@@ -42,14 +42,6 @@ bash
 ./game-simulator
 Or run with specific parameters:
 
-bash
-# Run with 5000 users for 15 seconds
-./game-simulator << EOF
-5000
-15
-EOF
-Configuration Options
-When running interactively, you can configure:
 
 Number of users (default: 1000)
 
